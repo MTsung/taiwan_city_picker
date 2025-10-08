@@ -1,7 +1,18 @@
 name: taiwan_city_picker
-description: "A new Flutter package project."
+description: "A Flutter widget for Taiwan city and district picker."
 version: 1.0.1
-homepage:
+homepage: https://github.com/MTsung/taiwan_city_picker
+repository: https://github.com/MTsung/taiwan_city_picker
+issue_tracker: https://github.com/MTsung/taiwan_city_picker/issues
+
+topics:
+  - taiwan
+  - city-picker
+
+screenshots:
+  - description: Taiwan City Picker
+    path: img/1-basic.png
+
 
 environment:
   sdk: ^3.8.1
