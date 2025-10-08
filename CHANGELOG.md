@@ -1,4 +1,8 @@
-## 1.0.1
+# 1.0.2
+
+- Update README.md 
+
+# 1.0.1
 
 - Taiwan City Picker widget with comprehensive county and district selection
 - TaiwanCityPickerController for programmatic control
