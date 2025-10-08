@@ -7,8 +7,8 @@
   <a href="https://opensource.org/licenses/MIT">
     <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT">
   </a>
-  <a href="https://opensource.org/licenses/MIT">
-    <img src="https://img.shields.io/github/stars/MTsung/taiwan_city_picker" alt="Github: Stars">
+  <a href="https://github.com/MTsung/taiwan_city_picker">
+    <img src="https://img.shields.io/github/stars/MTsung/taiwan_city_picker?" alt="Github: Stars">
   </a>
 </p>
 
