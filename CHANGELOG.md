@@ -1,3 +1,7 @@
+# 1.0.4
+
+- Added county code mapping table.
+
 # 1.0.3
 
 - Added Web Example
