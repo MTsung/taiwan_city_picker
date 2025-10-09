@@ -130,7 +130,7 @@
 
 ### 基本使用
 
-![1-basic](https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/1-basic.png)
+<img src="https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/1-basic.png" width="300"/>
 
 ```dart
 TaiwanCityPicker(
@@ -144,7 +144,7 @@ TaiwanCityPicker(
 
 ### Vertical (垂直 Layout)
 
-![2-vertical](https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/2-vertical.png)
+<img src="https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/2-vertical.png" width="300"/>
 
 ```dart
 TaiwanCityPicker(
@@ -155,7 +155,7 @@ TaiwanCityPicker(
 
 ### Custom Border (框線設定)
 
-![3-custom-border](https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/3-custom-border.png)
+<img src="https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/3-custom-border.png" width="300"/>
 
 ```dart
 TaiwanCityPicker(
@@ -169,7 +169,7 @@ TaiwanCityPicker(
 
 ### Location Sorting (距離由近到遠排序)
 
-![4-location-sorting](https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/4-location-sorting.png)
+<img src="https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/4-location-sorting.png" width="300"/>
 
 ```dart
 TaiwanCityPicker(
@@ -181,7 +181,7 @@ TaiwanCityPicker(
 
 ### Whitelist Zip Code (只顯示樹林、龜山)
 
-![5-whitelist-zip-code](https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/5-whitelist-zip-code.png)
+<img src="https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/5-whitelist-zip-code.png" width="300"/>
 
 ```dart
 TaiwanCityPicker(
@@ -192,7 +192,7 @@ TaiwanCityPicker(
 
 ### Blacklist County (不顯示外島縣市)
 
-![6-blacklist-county](https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/6-blacklist-county.png)
+<img src="https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/6-blacklist-county.png" width="300"/>
 
 ```dart
 TaiwanCityPicker(
@@ -203,7 +203,7 @@ TaiwanCityPicker(
 
 ### Variant Chinese characters (異體字)
 
-![7-variant-chinese-characters](https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/7-variant-chinese-characters.png)
+<img src="https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/7-variant-chinese-characters.png" width="300"/>
 
 ```dart
 TaiwanCityPicker(
@@ -215,7 +215,7 @@ TaiwanCityPicker(
 
 ### Default County Code (預設臺中市)
 
-![8-default-county-code](https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/8-default-county-code.png)
+<img src="https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/8-default-county-code.png" width="300"/>
 
 ```dart
 TaiwanCityPicker(
@@ -226,7 +226,7 @@ TaiwanCityPicker(
 
 ### Default Zip Code (預設信義區 110)
 
-![9-default-zip-code](https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/9-default-zip-code.png)
+<img src="https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/9-default-zip-code.png" width="300"/>
 
 ```dart
 TaiwanCityPicker(
@@ -237,7 +237,7 @@ TaiwanCityPicker(
 
 ### Searchable Mode
 
-![10-searchable-mode](https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/10-searchable-mode.png)
+<img src="https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/10-searchable-mode.png" width="300"/>
 
 ```dart
 TaiwanCityPicker(
@@ -248,7 +248,7 @@ TaiwanCityPicker(
 
 ### Controller Methods (控制器操作)
 
-![11-controller-methods](https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/11-controller-methods.png)
+<img src="https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/11-controller-methods.png" width="300"/>
 
 ```dart
 final TaiwanCityPickerController controller = TaiwanCityPickerController();
@@ -274,7 +274,7 @@ ElevatedButton(
 
 ### English Mode (英文)
 
-![12-english-mode](https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/12-english-mode.png)
+<img src="https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/12-english-mode.png" width="300"/>
 
 ```dart
 TaiwanCityPicker(
@@ -287,7 +287,7 @@ TaiwanCityPicker(
 
 ### Only County (只需要縣市選擇)
 
-![13-only-county](https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/13-only-county.png)
+<img src="https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/13-only-county.png" width="300"/>
 
 ```dart
 TaiwanCityPicker(
@@ -298,7 +298,7 @@ TaiwanCityPicker(
 
 ### Custom Builder 1 (自訂樣式 1)
 
-![14-custom-builder1](https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/14-custom-builder1.png)
+<img src="https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/14-custom-builder1.png" width="300"/>
 
 ```dart
 TaiwanCityPicker(
@@ -403,7 +403,7 @@ TaiwanCityPicker(
 
 ### Custom Builder 2 (自訂樣式 2)
 
-![15-custom-builder2](https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/15-custom-builder2.png)
+<img src="https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/15-custom-builder2.png" width="300"/>
 
 ```dart
 TaiwanCityPicker(
