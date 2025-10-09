@@ -1,3 +1,7 @@
+# 1.0.5
+
+- Adjusted image width in README.
+
 # 1.0.4
 
 - Added county code mapping table.
