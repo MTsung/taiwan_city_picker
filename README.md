@@ -12,7 +12,7 @@
   </a>
 </p>
 
-台灣縣市選擇器，可以自訂樣式。
+台灣縣市選擇器，可以自訂樣式。 [Web Demo](https://mtsung.github.io/taiwan_city_picker_demo/)
 
 <img src="https://raw.githubusercontent.com/MTsung/taiwan_city_picker/refs/heads/main/img/index.png" width="100%" />
 
